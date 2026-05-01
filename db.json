@@ -1,0 +1,33 @@
+{
+  "products": [
+    {
+      "name": "Hp laptop",
+      "price": 50000,
+      "image": "https://www.designinfo.in/wp-content/uploads/2023/10/HP-Laptop-15-12th-Gen-i5-1235U.webp",
+      "description": "desdcs ede wd w",
+      "id": "I1XJsIZW7Ic"
+    },
+    {
+      "name": "Lenovo laptop",
+      "price": 75000,
+      "image": "https://m.media-amazon.com/images/I/81epBowa4UL._AC_UF1000,1000_QL80_.jpg",
+      "description": "dfew ef wef w",
+      "id": "F910hDliJEk"
+    },
+    {
+      "name": "Dell Laptop ",
+      "price": 80000,
+      "image": "https://5.imimg.com/data5/DS/EU/MY-38697753/dell-laptops.jpeg",
+      "description": "ff fsdasf   afsff  afa",
+      "id": "UozTo4-IlLQ"
+    },
+    {
+      "name": "Lenovo  Gen 2 Laptop ",
+      "price": 78000,
+      "image": "https://m.media-amazon.com/images/I/617Af4lsBNL._AC_UF1000,1000_QL80_.jpg",
+      "description": "fef fcfw vniij fjjfj woj",
+      "id": "saTmBu5pGxU"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
